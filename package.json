@@ -1,0 +1,15 @@
+{
+  "name": "vitest-pool-workers-dynamic-repro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.13.1",
+    "vite": "^8.0.0",
+    "vitest": "^4.1.0",
+    "wrangler": "^4.66.0"
+  },
+  "packageManager": "pnpm@10.23.0"
+}
